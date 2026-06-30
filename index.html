@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio profesional de Nicoll Vanessa Diaz Valdes, Desarrolladora de Software Junior en Formación. Bucaramanga, Colombia." />
+  <meta name="author" content="Nicoll Vanessa Diaz Valdes" />
+  <title>Nicoll Vanessa Diaz Valdes — Desarrolladora de Software</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Jost (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo" aria-label="Ir al inicio">
+        <span class="logo-text">NVD</span>
+      </a>
+
+      <nav class="navbar__nav" id="nav-menu" role="navigation" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a href="#inicio"    class="nav__link">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
+          <li><a href="#skills"   class="nav__link">Habilidades</a></li>
+          <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+          <li><a href="#contacto" class="nav__link contact-cta">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+    <section class="hero" id="inicio" aria-label="Presentación">
+      <div class="hero__bg-decor" aria-hidden="true">
+        <div class="decor-circle decor-circle--1"></div>
+        <div class="decor-circle decor-circle--2"></div>
+        <div class="decor-line decor-line--1"></div>
+      </div>
+
+      <div class="hero__container">
+        <div class="hero__image-wrap reveal">
+          <!--
+            FOTO DE PERFIL
+            Reemplaza el archivo por /img/perfil.jpg
+            El placeholder desaparecerá automáticamente.
+          -->
+          <div class="hero__avatar">
+            <img
+              src="img/perfil.jpg"
+              alt="Fotografía profesional de Nicoll Vanessa Diaz Valdes"
+              class="hero__photo"
+              onerror="this.style.display='none'; this.parentElement.classList.add('avatar--placeholder')"
+              loading="eager"
+            />
+            <div class="avatar__ring" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal reveal--delay-1">Desarrolladora de Software</p>
+          <h1 class="hero__name reveal reveal--delay-2">
+            Nicoll Vanessa<br />
+            <em>Diaz Valdes</em>
+          </h1>
+          <p class="hero__role reveal reveal--delay-3">Desarrolladora de Software Junior en Formación</p>
+          <p class="hero__tagline reveal reveal--delay-4">
+            Diseño interfaces, escribo código y construyo experiencias digitales que importan.
+          </p>
+          <div class="hero__actions reveal reveal--delay-5">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto"  class="btn btn--ghost">Hablemos</a>
+          </div>
+          <div class="hero__social reveal reveal--delay-5">
+            <a href="https://github.com/vaneed" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Nicoll">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="mailto:nicolldiaz2208@gmail.com" aria-label="Correo electrónico">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
+    <section class="about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 — Sobre mí</span>
+          <h2 class="section-title" id="about-title">Un poco de <em>mi historia</em></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal reveal--delay-1">
+            <p>
+              Hola, soy Nicoll. Tengo 18 años, soy de Bucaramanga y estoy cursando Desarrollo de Software mientras construyo, día a día, una carrera que me apasiona profundamente.
+            </p>
+            <p>
+              Me gradué como bachiller técnico empresarial bilingüe y desde entonces no he parado de aprender. El desarrollo de software no es solo mi carrera — es la forma en que veo el mundo: como un problema que espera una solución elegante.
+            </p>
+            <p>
+              Me caracterizo por ser disciplinada, adaptable y con una curiosidad genuina por aprender. Disfruto trabajar en equipo, aportar ideas y asumir retos que me hagan crecer. Mi objetivo es claro: convertirme en una desarrolladora capaz de crear productos que tengan un impacto real en las personas.
+            </p>
+            <a href="#proyectos" class="about__link">Ver mis proyectos →</a>
+          </div>
+
+          <div class="about__info reveal reveal--delay-2">
+            <div class="info-card">
+              <h3 class="info-card__title">Datos personales</h3>
+              <ul class="info-list">
+                <li class="info-list__item">
+                  <span class="info-label">Edad</span>
+                  <span class="info-value">18 años</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-label">Ubicación</span>
+                  <span class="info-value">Bucaramanga, Colombia</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-label">Correo</span>
+                  <a href="mailto:nicolldiaz2208@gmail.com" class="info-value info-value--link">nicolldiaz2208@gmail.com</a>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-label">Teléfono</span>
+                  <a href="tel:+573046380367" class="info-value info-value--link">+57 304 638 0367</a>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-label">GitHub</span>
+                  <a href="https://github.com/vaneed" target="_blank" rel="noopener noreferrer" class="info-value info-value--link">github.com/vaneed</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="languages-card reveal reveal--delay-3">
+              <h3 class="info-card__title">Idiomas</h3>
+              <div class="lang-item">
+                <span class="lang-name">Español</span>
+                <span class="lang-level">Nativo</span>
+                <div class="lang-bar"><div class="lang-bar__fill" data-width="100"></div></div>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Inglés</span>
+                <span class="lang-level">B2</span>
+                <div class="lang-bar"><div class="lang-bar__fill" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ HABILIDADES ═══════════════════════════ -->
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 — Habilidades</span>
+          <h2 class="section-title" id="skills-title">Mi <em>stack tecnológico</em></h2>
+        </div>
+
+        <div class="skills__block">
+          <h3 class="skills__subtitle reveal">Tecnologías</h3>
+          <div class="tech-grid">
+
+            <article class="tech-card reveal" aria-label="HTML5">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+              </div>
+              <span class="tech-card__name">HTML5</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-1" aria-label="CSS3">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+              </div>
+              <span class="tech-card__name">CSS3</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-2" aria-label="JavaScript">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+              </div>
+              <span class="tech-card__name">JavaScript</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-3" aria-label="Python">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg>
+              </div>
+              <span class="tech-card__name">Python</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-4" aria-label="MySQL">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.19.shares 0l.014.013a.37.37 0 0 1 0 .014h-.014a.534.534 0 0 1-.274.033c-.115 0-.193-.014-.274-.033v-.013h.014c.054-.104.146-.19 0 0l-.014-.013a.37.37 0 0 0 0-.014h.014M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1zm0 1.5c5.247 0 9.5 4.253 9.5 9.5S17.247 21.5 12 21.5 2.5 17.247 2.5 12 6.753 2.5 12 2.5zm-.165 2.538c-3.574 0-5.304 2.478-5.304 4.988 0 1.363.516 2.573 1.45 3.437.79.73 1.882 1.178 3.132 1.178.57 0 1.088-.09 1.54-.25V12.7h-1.993v-1.5h3.526v4.068a6.98 6.98 0 0 1-3.073.68c-1.624 0-3.095-.582-4.17-1.576-1.149-1.06-1.807-2.567-1.807-4.334C5.136 7.18 7.468 4.538 12.2 4.538c1.21 0 2.403.263 3.29.72l-.696 1.367c-.72-.392-1.664-.587-2.46-.587H11.7z"/></svg>
+              </div>
+              <span class="tech-card__name">MySQL</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-1" aria-label="JSON">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.759 3.975h1.783V5.76H5.76V9.33c0 1.597-1.035 2.02-2.38 2.02H2.56v-1.784h.498c.59 0 .94-.19.94-.769V5.759c0-.997.33-1.44 1.255-1.684C4.33 3.83 3.998 3.387 3.998 2.39V.563H2.562V-1.22h.818C4.724-1.22 5.76-.797 5.76.8v3.175zM18.241 3.975h-1.783V5.76h1.783V9.33c0 1.597 1.035 2.02 2.38 2.02h.819v-1.784h-.498c-.59 0-.94-.19-.94-.769V5.759c0-.997-.33-1.44-1.255-1.684.924-.245 1.255-.688 1.255-1.685V.563h1.436V-1.22h-.818C19.277-1.22 18.24-.797 18.24.8v3.175zM14.381 8.059c0 .553-.449 1.002-1.003 1.002s-1.003-.449-1.003-1.002c0-.553.449-1.002 1.003-1.002s1.003.449 1.003 1.002zm-3.759 0c0 .553-.449 1.002-1.003 1.002s-1.003-.449-1.003-1.002c0-.553.449-1.002 1.003-1.002s1.003.449 1.003 1.002z"/></svg>
+              </div>
+              <span class="tech-card__name">JSON</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-2" aria-label="Git">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.608-.406-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+              </div>
+              <span class="tech-card__name">Git</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-3" aria-label="GitHub">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </div>
+              <span class="tech-card__name">GitHub</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-4" aria-label="Scrum">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm3.5-11.5l-5 3-3-2V13l3 2 5-3z"/></svg>
+              </div>
+              <span class="tech-card__name">Scrum</span>
+            </article>
+
+            <article class="tech-card reveal reveal--delay-1" aria-label="PSeInt">
+              <div class="tech-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 3a1 1 0 0 0-1 1v2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2V4a1 1 0 0 0-1-1H8zm1 2h6v2H9V5zm-4 4h14v10H5V9zm5 2v6l5-3-5-3z"/></svg>
+              </div>
+              <span class="tech-card__name">PSeInt</span>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Competencias -->
+        <div class="skills__block">
+          <h3 class="skills__subtitle reveal">Competencias</h3>
+          <div class="soft-grid">
+
+            <article class="soft-card reveal">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></svg>
+              </div>
+              <span>Adaptabilidad</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-1">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+              </div>
+              <span>Liderazgo</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-2">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>
+              </div>
+              <span>Creatividad</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-3">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <span>Disciplina</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-4">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+              </div>
+              <span>Empatía</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-1">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>
+              </div>
+              <span>Proactividad</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-2">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></svg>
+              </div>
+              <span>Comunicación</span>
+            </article>
+
+            <article class="soft-card reveal reveal--delay-3">
+              <div class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>
+              </div>
+              <span>Pensamiento crítico</span>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
+    <section class="projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 — Proyectos</span>
+          <h2 class="section-title" id="projects-title">Lo que he <em>construido</em></h2>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- Proyecto 1 -->
+          <article class="project-card reveal">
+            <!--
+              IMAGEN DEL PROYECTO
+              Reemplaza por /img/patitas.png para mostrar captura real.
+            -->
+            <div class="project-card__image">
+              <img
+                src="img/patitas.png"
+                alt="Captura de pantalla del proyecto Fundación Patitas Felices"
+                class="project-img"
+                onerror="this.style.display='none'; this.parentElement.classList.add('img--placeholder')"
+                loading="lazy"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Fundación Patitas Felices</h3>
+              <p class="project-card__desc">
+                Página web para una fundación de mascotas orientada a la adopción responsable. Presenta animales disponibles y promueve el bienestar animal mediante una interfaz clara e intuitiva.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <a href="https://github.com/vaneed/PatitasFelicesHTML.git" target="_blank" rel="noopener noreferrer" class="project-card__btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                Ver repositorio
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="project-card reveal reveal--delay-1">
+            <div class="project-card__image">
+              <img
+                src="img/rutas.png"
+                alt="Captura de pantalla del proyecto Rutas Seguras Kids"
+                class="project-img"
+                onerror="this.style.display='none'; this.parentElement.classList.add('img--placeholder')"
+                loading="lazy"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Rutas Seguras Kids</h3>
+              <p class="project-card__desc">
+                Aplicación web para la gestión y consulta de rutas de transporte escolar con clima en tiempo real. Interfaz organizada, accesible e integrada con la API de OpenWeather.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Fetch API</span>
+                <span class="tag">OpenWeather</span>
+              </div>
+              <a href="https://github.com/vaneed/Rutas-Kids.git" target="_blank" rel="noopener noreferrer" class="project-card__btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                Ver repositorio
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-card__image">
+              <img
+                src="img/delicias.png"
+                alt="Captura de pantalla del proyecto Delicias del Ayer"
+                class="project-img"
+                onerror="this.style.display='none'; this.parentElement.classList.add('img--placeholder')"
+                loading="lazy"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Delicias del Ayer</h3>
+              <p class="project-card__desc">
+                Aplicación web para la gestión y presentación de un negocio gastronómico. Diseño moderno e intuitivo que comunica sabor y tradición con la practicidad del software actual.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <a href="https://github.com/vaneed/Delicias-del-Ayer.git" target="_blank" rel="noopener noreferrer" class="project-card__btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                Ver repositorio
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 4 -->
+          <article class="project-card reveal reveal--delay-3">
+            <div class="project-card__image">
+              <img
+                src="img/compra.png"
+                alt="Captura de pantalla del proyecto Carrito de Compras"
+                class="project-img"
+                onerror="this.style.display='none'; this.parentElement.classList.add('img--placeholder')"
+                loading="lazy"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Carrito de Compras</h3>
+              <p class="project-card__desc">
+                Sistema interactivo de carrito de compras que permite explorar productos, agregar, editar y eliminar ítems mediante una interfaz sencilla y completamente dinámica.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <a href="https://github.com/vaneed/CarritoCompras.git" target="_blank" rel="noopener noreferrer" class="project-card__btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                Ver repositorio
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 — Contacto</span>
+          <h2 class="section-title" id="contact-title">¿Hablamos<em>?</em></h2>
+        </div>
+
+        <p class="contact__intro reveal reveal--delay-1">
+          Estoy disponible para oportunidades laborales, proyectos colaborativos o simplemente para conectar. No dudes en escribirme.
+        </p>
+
+        <div class="contact__grid">
+
+          <a href="mailto:nicolldiaz2208@gmail.com" class="contact-card reveal" aria-label="Enviar correo electrónico">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">Correo</span>
+              <span class="contact-card__value">nicolldiaz2208@gmail.com</span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+
+          <a href="tel:+573046380367" class="contact-card reveal reveal--delay-1" aria-label="Llamar por teléfono">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">Teléfono</span>
+              <span class="contact-card__value">+57 304 638 0367</span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+
+          <div class="contact-card contact-card--static reveal reveal--delay-2" aria-label="Ubicación">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">Ubicación</span>
+              <span class="contact-card__value">Bucaramanga, Santander, Colombia</span>
+            </div>
+          </div>
+
+          <a href="https://github.com/vaneed" target="_blank" rel="noopener noreferrer" class="contact-card reveal reveal--delay-3" aria-label="Perfil de GitHub">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/vaneed</span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; 2026 Nicoll Vanessa Diaz Valdes. Todos los derechos reservados.</p>
+      <div class="footer__social">
+        <a href="https://github.com/vaneed" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="mailto:nicolldiaz2208@gmail.com" aria-label="Correo">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver al inicio" title="Volver al inicio">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
